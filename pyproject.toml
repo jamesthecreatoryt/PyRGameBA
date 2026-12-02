@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "PyRGameBA"
+version = "0.1.0"
+description = "Pygame-ce bundle with a 16-bit custom RGBA framebuffer"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{name = "PyRGameBA contributors"}]
+dependencies = ["pygame-ce==2.5.8"]
+
+[project.optional-dependencies]
+test = []
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pyrgameba*"]
+
+[tool.setuptools.package-data]
+pyrgameba = ["py.typed", "vendor/**/*", "vendor/**/**/*", "vendor/**/**/**/*"]
